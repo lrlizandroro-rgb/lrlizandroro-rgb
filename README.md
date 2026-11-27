@@ -1,7 +1,7 @@
-### Hey, [Retxxu](https://github.com/lrlizandroro-rgb) 👋
+### Hey, [Rexxu](https://github.com/lrlizandroro-rgb) 👋
 
 <img src="unohana.gif" alt="Unohana GIF" align="right" width="280"/>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=Retxxu" alt="Retxxu" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=Rexxu" alt="Rexxu" /> </p>
 
 Welcome to my bread society.
 
